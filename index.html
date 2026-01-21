@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>The Main</title>
+	<link rel="stylesheet" type="text/css" href="">
+	<link rel="stylesheet" type="text/css"
+		href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+	<style type="text/css">
+		body {
+			margin: 0px;
+			padding: 0px;
+			background-color: #ccfff6;
+		}
+
+		.main-og {
+			/*margin: 0;*/
+			/*padding: 0;*/
+			background-image: url(asset/img/wal1.jpg);
+			background-size: cover;
+			height: auto;
+		}
+
+		/*			Navigation*/
+		.header {
+			position: sticky;
+			width: 100%;
+			top: 0;
+		}
+
+		.bar a:hover {
+			font-size: 45px;
+			color: white;
+			font-family: arial, Sans serif;
+		}
+
+		.header {
+			text-align: right;
+			bottom: 0;
+			background-color: #ccffff;
+		}
+
+		.bar {
+			flex: 1;
+		}
+
+		.logo {
+			margin-left: 50px;
+		}
+
+		.main {
+			padding: 10px;
+			margin: 0;
+			display: flex;
+			flex-wrap: wrap;
+		}
+
+		.bar a {
+			font-size: 40px;
+			text-decoration: none;
+			color: black;
+			padding: 10px;
+			margin: 20px;
+		}
+
+		/*			About*/
+
+		.h h1 {
+			text-align: center;
+		}
+
+		.about-container {
+			max-width: 1200px;
+			margin: 60px auto;
+			padding: 0px 20px 0px 20px;
+		}
+
+		.about-sub {
+			flex: 1;
+			width: 100%;
+		}
+
+		.about-con {
+			display: flex;
+			flex-wrap: wrap;
+			gap: 50px;
+		}
+
+		.about-img-1 {
+			margin-top: 50px;
+			display: flex;
+			flex-wrap: wrap;
+			gap: 40px;
+		}
+
+		.img {
+			gap: 10px;
+		}
+
+		.about-text h1 {
+			margin: 0;
+			line-height: 1;
+		}
+
+		.about-img img {
+			height: 400px;
+			width: auto;
+		}
+
+		/*			Service*/
+		.service-container {
+			padding: 20px;
+			max-width: 1200px;
+			margin: 10px auto;
+		}
+
+		.service-cont {
+			display: grid;
+			gap: 20px;
+			grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+		}
+
+		.sub-con {
+			background-color: #b3ffff;
+			border: 2px solid whitesmoke;
+			width: auto;
+			padding: 20px;
+		}
+
+		h3 {
+			margin: 5px;
+		}
+
+		.main-text {
+			padding-top: 20px;
+			line-height: 0.2;
+			margin: 0px;
+			text-align: center;
+		}
+
+		/*		 	article*/
+		.article-container {
+			max-width: 1200px;
+			margin: 20px auto;
+			padding: 20px;
+		}
+
+		.article-sub {
+			display: flex;
+			flex-wrap: wrap;
+			gap: 10px;
+		}
+
+		.article {
+			background-color: white;
+			flex: 1;
+		}
+
+		.article-img img {
+			width: 100%;
+			height: 400px;
+		}
+
+		.article-sub {
+			margin: 10px;
+			padding: 20px;
+		}
+
+		.article-text {
+			padding: 5px 10px 10px 10px;
+		}
+
+		.article-head {
+			text-align: center;
+		}
+
+		/*			contact*/
+		.socials-facebook,
+		.socials-facebook,
+		.socials-instagram,
+		.socials-linkedin,
+		.socials-youtube {
+			font-size: 35px;
+			margin: 10px 10px 10px 40px;
+		}
+
+		.contact-container {
+			max-width: 1200px;
+			margin: 10px auto;
+			padding: 20px;
+			display: flex;
+			flex-wrap: wrap;
+		}
+
+		.logo,
+		.connect,
+		.form {
+			flex: 1;
+		}
+
+		.Phone strong {
+			font-size: 20px;
+			margin-bottom: 10px;
+		}
+
+		.Phone {
+			margin-top: 20px;
+			margin-bottom: 20px;
+		}
+
+		.whatsapp {
+			display: flex;
+			margin: 5px;
+		}
+
+		.form input,
+		.form textarea {
+			margin: 5px;
+			padding: 10px;
+			border-radius: 5px;
+			width: 375px;
+
+		}
+
+		.form textarea {
+			width: 375px;
+		}
+
+		.btn button {
+			width: 400px;
+			padding: 10px;
+			border-radius: 10px;
+			background-color: orange;
+			color: white;
+			margin-left: 5px;
+		}
+
+		.form1 {
+			display: flex;
+			flex-wrap: wrap;
+		}
+
+		.form1 input {
+			flex: 1;
+		}
+
+		.aboutmain,
+		.servicemain,
+		.articlemain {
+			background-color: #ccffff;
+			padding: 20px 0px 20px 0px;
+		}
+
+		..homemain {
+			padding: 20px 0px 20px 0px;
+		}
+
+		.contactmain {
+			padding: 20px 0px 20px 0px;
+
+		}
+
+		.quary-text h2 {
+			text-align: center;
+		}
+
+		.contact-bro {
+			margin: 0;
+			padding: 0;
+		}
+
+		.what-text {
+			margin: 10px;
+		}
+
+		html {
+			scroll-behavior: smooth;
+		}
+
+		.contact-main {
+			color: white;
+		}
+
+		.Phone a {
+			text-align: center;
+			text-decoration: none;
+			color: red;
+		}
+
+		.what-text a {
+			font-size: 20px;
+			color: red;
+		}
+
+		.what-img img {
+			border-radius: 50px;
+			height: 40px;
+			width: 40px;
+		}
+
+		.home1 {
+			margin: 0;
+			height: 100vh;
+			width: 100vw;
+		}
+
+		.home1 {
+			max-width: 1200px;
+			margin: 5px auto;
+			justify-content: center;
+			justify-items: center;
+			align-content: center;
+			/*background-color: yellow;*/
+		}
+
+		.t1 h2 {
+			margin-top: 0;
+			font-size: 30px;
+		}
+
+		.t1,
+		.t2 {
+			justify-items: center;
+		}
+
+		.t2 h1 {
+			text-align: center;
+			margin-top: 0;
+			font-size: 80px;
+		}
+
+		.tx-home {
+			height: auto;
+		}
+	</style>
+</head>
+
+<body>
+	<nav class="header">
+		<div class="main">
+			<div class="bar">
+				<a href="#Home">Home</a>
+				<a href="#About">About</a>
+				<a href="#contact">Contact</a>
+				<a href="#article">Article</a>
+				<a href="#service">Services</a>
+			</div>
+		</div>
+	</nav>
+	<main class="main-og">
+		<section class="homemain" id="Home">
+			<div class="home1">
+				<div class="tx-home">
+					<div class="t1">
+						<h2>At Acossia, we believe that every business has a unique story waiting to be told.</h2>
+					</div>
+					<div class="t2">
+						<h1>Welcome to Acossia Acossia Acossia</h1>
+					</div>
+				</div>
+			</div>
+		</section>
+		<section id="About" class="aboutmain">
+			<div class="about-container">
+				<div class="h">
+					<strong>
+						<h1>About Us</h1>
+					</strong>
+				</div>
+				<div class="about-main">
+					<div class="about-con">
+						<div class="about-sub">
+							<div class="about-text">
+								<h1>Welcome to Acossia</h1>
+								<p>CRAFTING UNIQUE SUCCESS STORIES</p>
+								<p>At Acossia, we believe that every business has a unique story waiting to be told. We
+									specialize in transforming ecommerce ambitions into compelling success narratives
+									that resonate with audiences worldwide. Our dedication to crafting bespoke solutions
+									ensures that your journey with us is as remarkable as your business itself.</p>
+								<p><b>Discover how we make your story stand out:</b></p>
+								<p>● Tailored Strategies: Personalized approaches that align with your brand’s vision
+									and goals. ● Innovative Solutions: Creative techniques to differentiate your
+									ecommerce presence in a competitive landscape. ● Client-Centric Focus: Collaborative
+									partnerships that prioritize your success and growth. ● Measurable Impact: Achieving
+									tangible results that elevate your brand’s narrative and market position.</p>
+							</div>
+							<div class="about-img">
+								<img src="asset/img/taj2.jpg">
+							</div>
+						</div>
+						<div class="about-sub">
+							<div class="about-img-1">
+								<div class="img">
+									<img src="asset/img/taj1.jpg" height="400px" width="250px">
+								</div>
+								<div class="img">
+									<img src="C:\Monu\asset\IMG\taj6.jpg" height="400px" width="250px">
+								</div>
+							</div>
+							<div class="about-text">
+								<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Nemo iusto quidem laborum
+									atque, sapiente ipsa excepturi fuga cum sed in assumenda eos quasi harum culpa
+									laboriosam nulla, incidunt quae. Voluptatum.</p>
+								<p><b>Aliquid fuga sunt velit, temporibus molestias ab. Ipsa nesciunt totam, aliquid
+										dignissimos.</b></p>
+								<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Nesciunt ut a dolorem,
+									consectetur, eos suscipit consequatur magnam est dolore obcaecati adipisci expedita,
+									vero, iste ducimus qui numquam animi facilis officia?</p>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+		<section id="service" class="servicemain">
+			<div class="service-container">
+				<div class="main-text">
+					<p>
+					<h1>Our Service</h1><br>Voluptates architecto provident deserunt.</p>
+				</div>
+				<div class="service-cont">
+					<div class="sub-con">
+						01<br>
+						<h3>ACCOUNT MANAGEMENT</h3>
+						● Setup & Optimization<br>
+						● Listing Management<br>
+						● Inventory Monitoring<br>
+						● Performance Monitoring<br>
+						● Order Management<br>
+						● Feedback & Review Management<br>
+						● Account Health Checkups
+					</div>
+					<div class="sub-con">02<br>
+						<h3>IMAGING</h3>
+						● Product Photography<br>
+						● 360-Degree Product Photography<br>
+						● Lifestyle Photography<br>
+						● Image Editing and Enhancement<br>
+						● Infographics and Product Diagrams<br>
+						● Amazon Enhanced Brand Content (EBC)<br>
+						● Video Production<br>
+						● Image Consulting<br>
+						● Image Hosting and Management<br>
+					</div>
+					<div class="sub-con">03<br>
+						<h3>CATALOGING</h3><br>
+						● Product Listing Creation<br>
+						● Product Data Enhancement<br>
+						● Attribute Standardization<br>
+						● Category Management<br>
+						● Catalog Updates<br>
+						● Cross-Selling and Up-Selling<br>
+						● Competitor Analysis<br>
+						● Content Localization<br>
+						● Quality Assurance<br>
+						● Catalog Optimization<br>
+						● Bulk Uploads and Management<br>
+					</div>
+					<div class="sub-con">04<br>
+						<h3>ACCOUNT MANAGEMENT</h3>
+						● Setup & Optimization<br>
+						● Listing Management<br>
+						● Inventory Monitoring<br>
+						● Performance Monitoring<br>
+						● Order Management<br>
+						● Feedback & Review Management<br>
+						● Account Health Checkups
+					</div>
+					<div class="sub-con">05<br>
+						<h3>ADVERTISING OPTIMIZATION</h3>
+						● Campaign Strategy and Planning<br>
+						● Keyword Research and Optimization<br>
+						● Ad Creative Development<br>
+						● Campaign Setup and Structure<br>
+						● Bid Management<br>
+						● Negative Keyword Management<br>
+						● Campaign Monitoring and Optimization<br>
+						● A/B Testing<br>
+						● Promotional Campaigns<br>
+						● Reporting and Analysis<br>
+						● Competitor Analysis<br>
+						● Consulting and Training<br>
+					</div>
+					<div class="sub-con">06<br>
+						<h3>TRAINING</h3><br>
+						● Amazon Seller Central Training<br>
+						● Product Listing Optimization<br>
+						● Amazon Advertising Training<br>
+						● Inventory Management Training<br>
+						● Amazon SEO Training<br>
+						● Performance Metrics and Analytics<br>
+						● Policy and Compliance<br>
+						● Customer Service Excellence<br>
+						● Brand Registry and Protection<br>
+						● International Expansion<br>
+						● Advanced Strategies<br>
+						● Customized Workshops and Webinars<br>
+					</div>
+					<div class="sub-con">07<br>
+						<h3>FBA PREPARATION</h3><br>
+						● Product Inspection<br>
+						● Labeling and Barcoding<br>
+						● Packaging and Repackaging<br>
+						● Product Bundling<br>
+						● Inventory Management<br>
+						● Shipment Preparation<br>
+						● Compliance and Documentation<br>
+						● Storage and Warehousing<br>
+						● Returns Processing<br>
+						● Consulting and Training<br>
+						● Quality Control<br>
+						● Customized Services<br>
+					</div>
+				</div>
+			</div>
+		</section>
+		<section id="article" class="articlemain">
+			<div class="article-container">
+				<div class="article-head">
+					<h2><strong>Latest Articles</strong></h2>Architecto provident deserunt eveniet libero
+				</div>
+				<div class="article-main">
+					<div class="article-sub">
+						<div class="article">
+							<div class="article-img"><img src="asset\img\pic21.jpg" height="400px" width="300px"></div>
+							<div class="article-text">
+								<p>Notification 1</p>
+								<p>Fuga quae ratione inventore Preferendis porro.</p>
+								<a href="#">Go To The Articles</a>
+							</div>
+						</div>
+						<div class="article">
+							<div class="article-img"><img src="asset\img\pic31.jpg" height="400px" width="300px"></div>
+							<div class="article-text">
+								<p>Notification 2</p>
+								<p>Fuga quae ratione inventore Preferendis porro.</p>
+								<a href="#">Go To The Articles</a>
+							</div>
+						</div>
+						<div class="article">
+							<div class="article-img"><img src="asset\img\pic41.jpg" height="400px" width="300px"></div>
+							<div class="article-text">
+								<p>Notification 3</p>
+								<p>Fuga quae ratione inventore Preferendis porro.</p>
+								<a href="#">Go To The Articles</a>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+		<section id="contact" class="contactmain">
+			<div class="contact-bro">
+				<div class="contact-main">
+					<spam class="quary-text">
+						<h2>Quary Related</h2>
+					</spam>
+					<div class="contact-container">
+						<div class="logo">
+							<h2>Social Media Us</h2>
+							<div class="material-block">
+								<div class="socials-facebook"><i class="fab fa-facebook"></i></div>
+								<div class="socials-facebook"><i class="fab fa-twitter"></i></div>
+								<div class="socials-instagram"><i class="fab fa-instagram"></i></div>
+								<div class="socials-linkedin"><i class="fab fa-linkedin"></i></div>
+								<div class="socials-youtube"><i class="fab fa-youtube"></i></div><br>
+							</div>
+						</div>
+						<div class="connect">
+							<h2>Contact Us</h2>
+							<div class="Phone"><strong>Phone:</strong><br><a href="#">+91 999*******</a></div>
+							<div class="Phone"><strong>Address:</strong><br><a href="#">Deeksha KCR Town, Rohta,
+									Agra</a></div>
+							<div class="Phone"><strong>Email:</strong><br><a href="#">info@acossia.com</a></div>
+							<div class="whatsapp">
+								<div class="what-img"><a href="#"><img src="asset/img/what.png" height="35px"
+											width="35px"></a></div>
+								<div class="what-text"><a href="#">Chat on Whatsapp</a></div>
+							</div>
+						</div>
+						<div class="form">
+							<h2>Drop A Contact</h2>
+							<div class="form1">
+								<input type="text" placeholder="Name" required>
+								<input type="text" placeholder="Phone no" required>
+							</div>
+							<div class="form1">
+								<input type="text" placeholder="Email" required>
+								<input type="text" placeholder="Subject" required>
+							</div>
+							<textarea placeholder="Enter your query" required rows="3"></textarea><br>
+							<div class="btn">
+								<button type="submit">Send</button>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+	</main>
+</body>
+
+</html>
