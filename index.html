@@ -1,605 +1,310 @@
 <!DOCTYPE html>
-<html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Acossia - Modern E-commerce Solutions</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&amp;family=Inter:wght@300;400;500;600&amp;family=Material+Icons&amp;display=swap" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#C5A059", // Gold accent
+                        "background-light": "#FFFFFF",
+                        "background-dark": "#0F172A",
+                        navy: {
+                            DEFAULT: "#1E293B",
+                            darker: "#0F172A",
+                            lighter: "#334155"
+                        }
+                    },
+                    fontFamily: {
+                        display: ["Playfair Display", "serif"],
+                        body: ["Inter", "sans-serif"],
+                    },
+                    borderRadius: {
+                        DEFAULT: "0.5rem",
+                    },
+                },
+            },
+        };
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        .font-display { font-family: 'Playfair Display', serif; }
+        .service-card:hover { transform: translateY(-4px); }
+        .nav-blur { backdrop-filter: blur(12px); }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-800 dark:text-slate-200 transition-colors duration-300">
+<nav class="sticky top-0 z-50 bg-white/80 dark:bg-navy-darker/80 nav-blur border-b border-slate-200 dark:border-slate-800">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex justify-between items-center h-16">
+<div class="flex-shrink-0 flex items-center">
+<span class="text-2xl font-display font-bold text-navy dark:text-white">ACOSSIA</span>
+</div>
+<div class="hidden md:flex space-x-8">
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Home</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#about">About</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#services">Services</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#articles">Articles</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#contact">Contact</a>
+</div>
+<div class="md:hidden">
+<button class="p-2 text-slate-600 dark:text-slate-400">
+<span class="material-icons">menu</span>
+</button>
+</div>
+</div>
+</div>
+</nav>
+<section class="relative py-20 px-6 bg-slate-50 dark:bg-navy-darker overflow-hidden">
+<div class="absolute inset-0 opacity-10 pointer-events-none">
+<div class="absolute top-0 right-0 w-96 h-96 bg-primary rounded-full blur-3xl -translate-y-1/2 translate-x-1/2"></div>
+</div>
+<div class="max-w-4xl mx-auto text-center relative z-10">
+<p class="text-primary font-medium tracking-widest uppercase text-sm mb-4">Established Excellence</p>
+<h1 class="text-4xl md:text-6xl font-display text-navy dark:text-white mb-6 leading-tight">
+                Welcome to <span class="text-primary">Acossia</span> Professional Agency
+            </h1>
+<p class="text-lg text-slate-600 dark:text-slate-400 max-w-2xl mx-auto leading-relaxed">
+                At Acossia, we believe that every business has a unique story waiting to be told. We transform ecommerce ambitions into compelling success stories.
+            </p>
+<div class="mt-10">
+<a class="bg-primary hover:bg-opacity-90 text-white px-8 py-4 rounded-full font-semibold transition-all shadow-lg inline-flex items-center" href="#services">
+                    Discover Our Services
+                    <span class="material-icons ml-2 text-sm">arrow_forward</span>
+</a>
+</div>
+</div>
+</section>
+<section class="py-24 px-6" id="about">
+<div class="max-w-7xl mx-auto">
+<div class="grid md:grid-cols-2 gap-16 items-center">
+<div>
+<h2 class="text-primary text-sm font-bold tracking-widest uppercase mb-2">About Us</h2>
+<h3 class="text-3xl font-display text-navy dark:text-white mb-6">Crafting Unique Success Stories</h3>
+<p class="text-slate-600 dark:text-slate-400 mb-6 leading-relaxed">
+                        We specialize in transforming ecommerce ambitions into compelling success narratives that resonate with audiences worldwide. Our dedication to crafting bespoke solutions ensures that your journey with us is as remarkable as your business itself.
+                    </p>
+<ul class="space-y-4 mb-8">
+<li class="flex items-start">
+<span class="material-icons text-primary mr-3 text-lg">check_circle</span>
+<span class="text-slate-700 dark:text-slate-300"><strong>Tailored Strategies:</strong> Personalized approaches aligned with your vision.</span>
+</li>
+<li class="flex items-start">
+<span class="material-icons text-primary mr-3 text-lg">check_circle</span>
+<span class="text-slate-700 dark:text-slate-300"><strong>Innovative Solutions:</strong> Creative techniques for competitive landscapes.</span>
+</li>
+<li class="flex items-start">
+<span class="material-icons text-primary mr-3 text-lg">check_circle</span>
+<span class="text-slate-700 dark:text-slate-300"><strong>Client-Centric Focus:</strong> Collaborative partnerships prioritizing growth.</span>
+</li>
+</ul>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<img alt="Business team meeting" class="rounded-2xl shadow-xl w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCcNZQthKAktpprSSjdZvT5StnWJ3ReQ2IxRIXxJrku65Wb3mtvYio4YuSV6RT-Wo-0j8-Vo_ihzHYZqo8I0QmYBn334QeaMpq9XRogs_zCrGa53qNOknkVtOKht-zja_5lrJOOVBb0sIGxdCV4Xnu-Mclqs9PwToFjPmxZnvZjQyd2ip3Q4CGK_3kTbCFeEX-LogcXBwP1QuyQzCUFKUyjYz-Su9SNnXzXqWCZdygq4-QdDmiJmPjZwIn1VsmatSbvDw97EUQyVcJu"/>
+<img alt="Ecommerce strategy planning" class="rounded-2xl shadow-xl mt-8 w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDxWtRGxOlNSEPS9yx0H7oqJMJjtLVr4NgyCHWEvZuUOEGKqjMWj_dofAxefs1QzZOUbgqb_4qeOIHF0oprjpj1bG325L4C4uK1hK8Dm-Y7q80V-aqiDEttMe_8yugyZz64gPXh_CJyD9tuRJrtI_BVENeB4T1QoVa7Thp375ozE6YsbvqEpDoXrKyvHo-O6KToDVvXC80pPKM2wedRqM8PvB40lpNKlKn1z5L2FEbSMtxS6jtyZtjWo0FF3ARg58lgvudQf2UuCOuK"/>
+</div>
+</div>
+</div>
+</section>
+<section class="py-24 px-6 bg-slate-50 dark:bg-navy-darker" id="services">
+<div class="max-w-7xl mx-auto">
+<div class="text-center mb-16">
+<h2 class="text-primary text-sm font-bold tracking-widest uppercase mb-2">Capabilities</h2>
+<h3 class="text-4xl font-display text-navy dark:text-white">Our Services</h3>
+<p class="mt-4 text-slate-600 dark:text-slate-400 max-w-xl mx-auto">Comprehensive solutions for modern digital marketplaces.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<div class="service-card p-8 bg-white dark:bg-navy-lighter rounded-2xl shadow-md transition-all border border-slate-100 dark:border-slate-800">
+<span class="text-primary font-display text-4xl mb-4 block opacity-20">01</span>
+<h4 class="text-xl font-bold mb-4 dark:text-white">Account Management</h4>
+<ul class="space-y-2 text-sm text-slate-600 dark:text-slate-400">
+<li class="flex items-center"><span class="w-1.5 h-1.5 bg-primary rounded-full mr-2"></span> Setup &amp; Optimization</li>
+<li class="flex items-center"><span class="w-1.5 h-1.5 bg-primary rounded-full mr-2"></span> Listing Management</li>
+<li class="flex items-center"><span class="w-1.5 h-1.5 bg-primary rounded-full mr-2"></span> Inventory Monitoring</li>
+<li class="flex items-center"><span class="w-1.5 h-1.5 bg-primary rounded-full mr-2"></span> Performance Monitoring</li>
+</ul>
+</div>
+<div class="service-card p-8 bg-white dark:bg-navy-lighter rounded-2xl shadow-md transition-all border border-slate-100 dark:border-slate-800">
+<span class="text-primary font-display text-4xl mb-4 block opacity-20">02</span>
+<h4 class="text-xl font-bold mb-4 dark:text-white">Imaging</h4>
+<ul class="space-y-2 text-sm text-slate-600 dark:text-slate-400">
+<li class="flex items-center"><span class="w-1.5 h-1.5 bg-primary rounded-full mr-2"></span> Product Photography</li>
+<li class="flex items-center"><span class="w-1.5 h-1.5 bg-primary rounded-full mr-2"></span> 360 Degree Photography</li>
+<li class="flex items-center"><span class="w-1.5 h-1.5 bg-primary rounded-full mr-2"></span> Image Editing &amp; Enhancement</li>
+<li class="flex items-center"><span class="w-1.5 h-1.5 bg-primary rounded-full mr-2"></span> Amazon Enhanced Content (EBC)</li>
+</ul>
+</div>
+<div class="service-card p-8 bg-white dark:bg-navy-lighter rounded-2xl shadow-md transition-all border border-slate-100 dark:border-slate-800">
+<span class="text-primary font-display text-4xl mb-4 block opacity-20">03</span>
+<h4 class="text-xl font-bold mb-4 dark:text-white">Cataloging</h4>
+<ul class="space-y-2 text-sm text-slate-600 dark:text-slate-400">
+<li class="flex items-center"><span class="w-1.5 h-1.5 bg-primary rounded-full mr-2"></span> Product Listing Creation</li>
+<li class="flex items-center"><span class="w-1.5 h-1.5 bg-primary rounded-full mr-2"></span> Attribute Standardization</li>
+<li class="flex items-center"><span class="w-1.5 h-1.5 bg-primary rounded-full mr-2"></span> Category Management</li>
+<li class="flex items-center"><span class="w-1.5 h-1.5 bg-primary rounded-full mr-2"></span> Bulk Uploads &amp; Optimization</li>
+</ul>
+</div>
+<div class="service-card p-8 bg-white dark:bg-navy-lighter rounded-2xl shadow-md transition-all border border-slate-100 dark:border-slate-800">
+<span class="text-primary font-display text-4xl mb-4 block opacity-20">04</span>
+<h4 class="text-xl font-bold mb-4 dark:text-white">Advertising Optm.</h4>
+<ul class="space-y-2 text-sm text-slate-600 dark:text-slate-400">
+<li class="flex items-center"><span class="w-1.5 h-1.5 bg-primary rounded-full mr-2"></span> Campaign Strategy &amp; Planning</li>
+<li class="flex items-center"><span class="w-1.5 h-1.5 bg-primary rounded-full mr-2"></span> Keyword Research</li>
+<li class="flex items-center"><span class="w-1.5 h-1.5 bg-primary rounded-full mr-2"></span> Negative Keyword Management</li>
+<li class="flex items-center"><span class="w-1.5 h-1.5 bg-primary rounded-full mr-2"></span> Performance Analysis</li>
+</ul>
+</div>
+<div class="service-card p-8 bg-white dark:bg-navy-lighter rounded-2xl shadow-md transition-all border border-slate-100 dark:border-slate-800">
+<span class="text-primary font-display text-4xl mb-4 block opacity-20">05</span>
+<h4 class="text-xl font-bold mb-4 dark:text-white">Training</h4>
+<ul class="space-y-2 text-sm text-slate-600 dark:text-slate-400">
+<li class="flex items-center"><span class="w-1.5 h-1.5 bg-primary rounded-full mr-2"></span> Amazon Seller Central Training</li>
+<li class="flex items-center"><span class="w-1.5 h-1.5 bg-primary rounded-full mr-2"></span> Inventory Management Training</li>
+<li class="flex items-center"><span class="w-1.5 h-1.5 bg-primary rounded-full mr-2"></span> Advanced Strategies</li>
+<li class="flex items-center"><span class="w-1.5 h-1.5 bg-primary rounded-full mr-2"></span> Customized Workshops</li>
+</ul>
+</div>
+<div class="service-card p-8 bg-white dark:bg-navy-lighter rounded-2xl shadow-md transition-all border border-slate-100 dark:border-slate-800">
+<span class="text-primary font-display text-4xl mb-4 block opacity-20">06</span>
+<h4 class="text-xl font-bold mb-4 dark:text-white">FBA Preparation</h4>
+<ul class="space-y-2 text-sm text-slate-600 dark:text-slate-400">
+<li class="flex items-center"><span class="w-1.5 h-1.5 bg-primary rounded-full mr-2"></span> Labeling &amp; Barcoding</li>
+<li class="flex items-center"><span class="w-1.5 h-1.5 bg-primary rounded-full mr-2"></span> Product Bundling</li>
+<li class="flex items-center"><span class="w-1.5 h-1.5 bg-primary rounded-full mr-2"></span> Storage and Warehousing</li>
+<li class="flex items-center"><span class="w-1.5 h-1.5 bg-primary rounded-full mr-2"></span> Returns Processing</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<section class="py-24 px-6" id="articles">
+<div class="max-w-7xl mx-auto">
+<div class="flex justify-between items-end mb-12">
+<div>
+<h2 class="text-primary text-sm font-bold tracking-widest uppercase mb-2">Knowledge Hub</h2>
+<h3 class="text-4xl font-display text-navy dark:text-white">Latest Articles</h3>
+</div>
+<a class="text-primary font-semibold hover:underline flex items-center" href="#">
+                    View All <span class="material-icons text-sm ml-1">arrow_outward</span>
+</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="group">
+<div class="overflow-hidden rounded-2xl mb-4 aspect-video bg-slate-200">
+<img alt="Market data analysis" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBsb0tewxw8X3BcE9XswuMXehaMq_xaMjOaN9cnlOmUr-OA2XWs7S8tfV2SWfhs_Pf0d52IpPNwUhjijDtc5VvH6enVRcqRD3TTyZ5zYEPZ4sz6TuJ6VYR-auDvKVtP4YSqXj64WbIcipl3VoYewI2TKddH7bMeFdF_6dEPE-DQBvbyvtvt2gqHSAf8t509KQ6sRNPs2KldcJd9j055Rl9gejsa2qavwCkGJLZG3hiAdXKvhjNJUF4Ts_UCOyabNAz_pFMHYhnbqXfJ"/>
+</div>
+<h4 class="text-lg font-bold mb-2 group-hover:text-primary transition-colors dark:text-white">Maximizing Your Q4 Sales Strategy</h4>
+<p class="text-sm text-slate-600 dark:text-slate-400 mb-4">Learn the essential steps to prepare your inventory and advertising for the peak season...</p>
+<a class="text-primary text-sm font-bold uppercase tracking-wider hover:opacity-80" href="#">Read More</a>
+</div>
+<div class="group">
+<div class="overflow-hidden rounded-2xl mb-4 aspect-video bg-slate-200">
+<img alt="Ecommerce logistics" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDRAH2OF354kA5-h6E_z8oNImF_BbH7E_sY9cDNdSCu9ESlPGhOjrZFEdtL__R5e0d-PxAIITUH_64O3rXOPhFGhSWwBnZP5XMyWyWOkEz1jmE3cDTiaeCLRliTDRscoc7n0wPIDimXvXW-fp47lRBKawDrUMwcly9urJNXSs4kyHgAj6NpOlv6PWu500gkQKqBcqgf6dodWdlH2GHXj_h4AodC3qCu_yRYRfRXRLh8S7BCgp0wDA9efdB93FUehuHPAE2IXEaZWowS"/>
+</div>
+<h4 class="text-lg font-bold mb-2 group-hover:text-primary transition-colors dark:text-white">The Future of Amazon Logistics</h4>
+<p class="text-sm text-slate-600 dark:text-slate-400 mb-4">How automation and AI are reshaping the way we think about storage and shipping...</p>
+<a class="text-primary text-sm font-bold uppercase tracking-wider hover:opacity-80" href="#">Read More</a>
+</div>
+<div class="group">
+<div class="overflow-hidden rounded-2xl mb-4 aspect-video bg-slate-200">
+<img alt="Digital advertising meeting" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBGcecWzu3-7jrhraXSQ0JPP8DtHkYPCcY1Kvef-SKK90wJIydL2NFu2SiHp69YDQ0tc1QLOM8MvFRxIuGqW2W3NWaC7yD5pYGNfp5MSCkcJrHNh0Q3vYSUoyKorHog0SnlbYT8AyIHtbUkvcOLqxV4uf-tawA6-HMtEI4i_CuhzYfkpMzX3c1GqopjPZ4IwdM0iGHnphAGeHYtM0z1gpCbInkcdw7FSXqazg7hfZSKAaMInLk8HYL3ulzLQA6vS7-GzumBma4KwRFP"/>
+</div>
+<h4 class="text-lg font-bold mb-2 group-hover:text-primary transition-colors dark:text-white">Mastering PPC for New Brands</h4>
+<p class="text-sm text-slate-600 dark:text-slate-400 mb-4">A step-by-step guide for small businesses looking to enter competitive marketplaces...</p>
+<a class="text-primary text-sm font-bold uppercase tracking-wider hover:opacity-80" href="#">Read More</a>
+</div>
+</div>
+</div>
+</section>
+<footer class="bg-navy dark:bg-navy-darker text-white pt-20 pb-10 px-6" id="contact">
+<div class="max-w-7xl mx-auto">
+<div class="grid lg:grid-cols-2 gap-16 mb-20">
+<div>
+<h3 class="text-3xl font-display mb-8">Get in Touch</h3>
+<div class="space-y-8">
+<div class="flex items-start">
+<div class="bg-white/10 p-3 rounded-lg mr-4">
+<span class="material-icons text-primary">phone</span>
+</div>
+<div>
+<p class="text-slate-400 text-sm">Call Us</p>
+<p class="text-lg font-medium">+91 999*******</p>
+</div>
+</div>
+<div class="flex items-start">
+<div class="bg-white/10 p-3 rounded-lg mr-4">
+<span class="material-icons text-primary">location_on</span>
+</div>
+<div>
+<p class="text-slate-400 text-sm">Our Office</p>
+<p class="text-lg font-medium">Deeksha KCR Town, Rohta, Agra</p>
+</div>
+</div>
+<div class="flex items-start">
+<div class="bg-white/10 p-3 rounded-lg mr-4">
+<span class="material-icons text-primary">email</span>
+</div>
+<div>
+<p class="text-slate-400 text-sm">Email Address</p>
+<p class="text-lg font-medium">info@acossia.com</p>
+</div>
+</div>
+</div>
+<div class="mt-12">
+<p class="text-slate-400 text-sm mb-4">Follow Us</p>
+<div class="flex space-x-4">
+<a class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-primary transition-colors" href="#">
+<img alt="Facebook" class="w-5 h-5" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDOdLPq1shNOrljAN00kHV1bgrUH8JhoNhKyjzGm-vt_2qaZhDdZiDt05Pmowr6aF9uvhJiwZw_i4m0a8DvA96Xh4F6J7qH9r5_2NXIE5bbtYLfySmBxLhdW5zBIsz50wtFBpAcvSM50MgzdtkY2DPHlwHLmvrc5vqQMwziCp6XCFT_YY4g8eD3z2r0hGw_cEWYfsOuabY_V5YqKfO7oCOVz9mJdxMRzGzDfsK7CzXtEoLNiUpYqI40seLr5zRIWmujdaucHAaoxiFG"/>
+</a>
+<a class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-primary transition-colors" href="#">
+<img alt="Twitter" class="w-5 h-5" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCbDeCH4COn6aOPpX4uWJICIuTG7a9jjSu4wfCkgDPgd6htnFA2HBc-kqSKmTuI9HutHfG95PU5SJABHnqev5lnhma9ChSYszhDovuBaUVmA7KUhnVy4kBUQKn53T3rzsYXfw8hzBSi82TPQXwJ5v4wWyQg6MgwlPht_-Hq0ZAwXFelyIZ70Id5hRfOY_CB2y64ohlmFKt3Qy6Mihuld8vOKusEeBE-OUrE7_Y7yZ2r6neWb5ba74CqX4AXmV9bJUkpWq_WLSTgLyNf"/>
+</a>
+<a class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-primary transition-colors" href="#">
+<img alt="Instagram" class="w-5 h-5" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA6IojSmr3FKETsduzgDwCtHNvmOF38y8Jy2j6xs6nAs21rk8pHxYDQKXt0SOht8B6iZmvk09PWpnCK_OW57QE88kLsIfDiw0nHr05NdP97n8vBNvi4X5zTrmPvrxqh7J_gitNqpW9y1c5yfCiIzpNliEQGKFvkQdp6vxLwjfNOKCuoqqieR5-lL1hKZNyiw9N3VzKK-9sDhC_93xJPSbyZi1B8w8hTJ5Inh2GIYXsUPcvxlkMY0mvIAY7Dx56aFbA8JsL3Z0Wasxel"/>
+</a>
+<a class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-primary transition-colors" href="#">
+<img alt="LinkedIn" class="w-5 h-5" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAQtMNWCnDOxLgIt8VFUvCKejUqK0GdT5Pr1UDo2PJrcB-u-PO4NlSGYHZJgPQAIcmAx279Kj4EgwKjTz-wDPXxHaQokgzw1opaN6WjQulX92NHlWaY4VYv8SgsJG34MBW0S_TsG-FvcDq53pq6prmf1fGF6Oep4XM-_PhbDN3qEbZZlwxGSLdXhbEXm4WklgrrSyD5NI1R04wgIghUcKLFPAIFOM4jaTjL0A200IBF1r328Oelcry6aKCbf1w9pZbg2Yz8vuxTiFFn"/>
+</a>
+</div>
+</div>
+</div>
+<div class="bg-white/5 p-8 rounded-3xl backdrop-blur-sm border border-white/10">
+<h4 class="text-xl font-bold mb-6">Drop a Contact</h4>
+<form class="space-y-4">
+<div class="grid grid-cols-2 gap-4">
+<input class="bg-white/10 border-transparent focus:border-primary focus:ring-0 rounded-xl px-4 py-3 text-white placeholder:text-slate-400 w-full" placeholder="Your Name" type="text"/>
+<input class="bg-white/10 border-transparent focus:border-primary focus:ring-0 rounded-xl px-4 py-3 text-white placeholder:text-slate-400 w-full" placeholder="Phone No" type="tel"/>
+</div>
+<input class="bg-white/10 border-transparent focus:border-primary focus:ring-0 rounded-xl px-4 py-3 text-white placeholder:text-slate-400 w-full" placeholder="Email Address" type="email"/>
+<input class="bg-white/10 border-transparent focus:border-primary focus:ring-0 rounded-xl px-4 py-3 text-white placeholder:text-slate-400 w-full" placeholder="Subject" type="text"/>
+<textarea class="bg-white/10 border-transparent focus:border-primary focus:ring-0 rounded-xl px-4 py-3 text-white placeholder:text-slate-400 w-full" placeholder="Your Query" rows="4"></textarea>
+<button class="w-full bg-primary hover:bg-opacity-90 text-navy font-bold py-4 rounded-xl transition-all shadow-xl" type="submit">
+                            Send Message
+                        </button>
+</form>
+</div>
+</div>
+<div class="pt-8 border-t border-white/10 flex flex-col md:flex-row justify-between items-center text-slate-500 text-sm">
+<p>© 2024 Acossia. All rights reserved.</p>
+<div class="mt-4 md:mt-0 flex space-x-6">
+<a class="hover:text-white transition-colors" href="#">Privacy Policy</a>
+<a class="hover:text-white transition-colors" href="#">Terms of Service</a>
+</div>
+</div>
+</div>
+</footer>
+<a class="fixed bottom-6 right-6 bg-[#25D366] text-white p-4 rounded-full shadow-2xl z-50 hover:scale-110 transition-transform flex items-center justify-center" href="#">
+<img alt="Chat on Whatsapp" class="w-7 h-7" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAagGnRDhEuxaO1Xb0QXgnEU4WCxha5oIiwew39ejNUfVup1O6VlAo3wKuOKyg4Jk_NW7PWJ3OKMvXvTZaDBHdHVNoEtWysuc2dkhnkR3yaU6OOpt1M4OPyjxhl0uC2fMAD3LksIQpXZ8F0FWLbHrdnVTr_ZJVjQohUQIlDGGILt3ezuDwSd99CCXo7zVeBy5rcgV7h-qF6DntLMfKrNLD9dW6YcSdbwfChDHAPF4LbSexU2HmCp7fZ5Cr4WlWtj94kag8kGHaoxS-r"/>
+</a>
 
-<head>
-	<meta charset="utf-8">
-	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<title>The Main</title>
-	<link rel="stylesheet" type="text/css" href="">
-	<link rel="stylesheet" type="text/css"
-		href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-	<style type="text/css">
-		body {
-			margin: 0px;
-			padding: 0px;
-			background-color: #ccfff6;
-		}
-
-		.main-og {
-			/*margin: 0;*/
-			/*padding: 0;*/
-			background-image: url(asset/img/wal1.jpg);
-			background-size: cover;
-			height: auto;
-		}
-
-		/*			Navigation*/
-		.header {
-			position: sticky;
-			width: 100%;
-			top: 0;
-		}
-
-		.bar a:hover {
-			font-size: 45px;
-			color: white;
-			font-family: arial, Sans serif;
-		}
-
-		.header {
-			text-align: right;
-			bottom: 0;
-			background-color: #ccffff;
-		}
-
-		.bar {
-			flex: 1;
-		}
-
-		.logo {
-			margin-left: 50px;
-		}
-
-		.main {
-			padding: 10px;
-			margin: 0;
-			display: flex;
-			flex-wrap: wrap;
-		}
-
-		.bar a {
-			font-size: 40px;
-			text-decoration: none;
-			color: black;
-			padding: 10px;
-			margin: 20px;
-		}
-
-		/*			About*/
-
-		.h h1 {
-			text-align: center;
-		}
-
-		.about-container {
-			max-width: 1200px;
-			margin: 60px auto;
-			padding: 0px 20px 0px 20px;
-		}
-
-		.about-sub {
-			flex: 1;
-			width: 100%;
-		}
-
-		.about-con {
-			display: flex;
-			flex-wrap: wrap;
-			gap: 50px;
-		}
-
-		.about-img-1 {
-			margin-top: 50px;
-			display: flex;
-			flex-wrap: wrap;
-			gap: 40px;
-		}
-
-		.img {
-			gap: 10px;
-		}
-
-		.about-text h1 {
-			margin: 0;
-			line-height: 1;
-		}
-
-		.about-img img {
-			height: 400px;
-			width: auto;
-		}
-
-		/*			Service*/
-		.service-container {
-			padding: 20px;
-			max-width: 1200px;
-			margin: 10px auto;
-		}
-
-		.service-cont {
-			display: grid;
-			gap: 20px;
-			grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
-		}
-
-		.sub-con {
-			background-color: #b3ffff;
-			border: 2px solid whitesmoke;
-			width: auto;
-			padding: 20px;
-		}
-
-		h3 {
-			margin: 5px;
-		}
-
-		.main-text {
-			padding-top: 20px;
-			line-height: 0.2;
-			margin: 0px;
-			text-align: center;
-		}
-
-		/*		 	article*/
-		.article-container {
-			max-width: 1200px;
-			margin: 20px auto;
-			padding: 20px;
-		}
-
-		.article-sub {
-			display: flex;
-			flex-wrap: wrap;
-			gap: 10px;
-		}
-
-		.article {
-			background-color: white;
-			flex: 1;
-		}
-
-		.article-img img {
-			width: 100%;
-			height: 400px;
-		}
-
-		.article-sub {
-			margin: 10px;
-			padding: 20px;
-		}
-
-		.article-text {
-			padding: 5px 10px 10px 10px;
-		}
-
-		.article-head {
-			text-align: center;
-		}
-
-		/*			contact*/
-		.socials-facebook,
-		.socials-facebook,
-		.socials-instagram,
-		.socials-linkedin,
-		.socials-youtube {
-			font-size: 35px;
-			margin: 10px 10px 10px 40px;
-		}
-
-		.contact-container {
-			max-width: 1200px;
-			margin: 10px auto;
-			padding: 20px;
-			display: flex;
-			flex-wrap: wrap;
-		}
-
-		.logo,
-		.connect,
-		.form {
-			flex: 1;
-		}
-
-		.Phone strong {
-			font-size: 20px;
-			margin-bottom: 10px;
-		}
-
-		.Phone {
-			margin-top: 20px;
-			margin-bottom: 20px;
-		}
-
-		.whatsapp {
-			display: flex;
-			margin: 5px;
-		}
-
-		.form input,
-		.form textarea {
-			margin: 5px;
-			padding: 10px;
-			border-radius: 5px;
-			width: 375px;
-
-		}
-
-		.form textarea {
-			width: 375px;
-		}
-
-		.btn button {
-			width: 400px;
-			padding: 10px;
-			border-radius: 10px;
-			background-color: orange;
-			color: white;
-			margin-left: 5px;
-		}
-
-		.form1 {
-			display: flex;
-			flex-wrap: wrap;
-		}
-
-		.form1 input {
-			flex: 1;
-		}
-
-		.aboutmain,
-		.servicemain,
-		.articlemain {
-			background-color: #ccffff;
-			padding: 20px 0px 20px 0px;
-		}
-
-		..homemain {
-			padding: 20px 0px 20px 0px;
-		}
-
-		.contactmain {
-			padding: 20px 0px 20px 0px;
-
-		}
-
-		.quary-text h2 {
-			text-align: center;
-		}
-
-		.contact-bro {
-			margin: 0;
-			padding: 0;
-		}
-
-		.what-text {
-			margin: 10px;
-		}
-
-		html {
-			scroll-behavior: smooth;
-		}
-
-		.contact-main {
-			color: white;
-		}
-
-		.Phone a {
-			text-align: center;
-			text-decoration: none;
-			color: red;
-		}
-
-		.what-text a {
-			font-size: 20px;
-			color: red;
-		}
-
-		.what-img img {
-			border-radius: 50px;
-			height: 40px;
-			width: 40px;
-		}
-
-		.home1 {
-			margin: 0;
-			height: 100vh;
-			width: 100vw;
-		}
-
-		.home1 {
-			max-width: 1200px;
-			margin: 5px auto;
-			justify-content: center;
-			justify-items: center;
-			align-content: center;
-			/*background-color: yellow;*/
-		}
-
-		.t1 h2 {
-			margin-top: 0;
-			font-size: 30px;
-		}
-
-		.t1,
-		.t2 {
-			justify-items: center;
-		}
-
-		.t2 h1 {
-			text-align: center;
-			margin-top: 0;
-			font-size: 80px;
-		}
-
-		.tx-home {
-			height: auto;
-		}
-	</style>
-</head>
-
-<body>
-	<nav class="header">
-		<div class="main">
-			<div class="bar">
-				<a href="#Home">Home</a>
-				<a href="#About">About</a>
-				<a href="#contact">Contact</a>
-				<a href="#article">Article</a>
-				<a href="#service">Services</a>
-			</div>
-		</div>
-	</nav>
-	<main class="main-og">
-		<section class="homemain" id="Home">
-			<div class="home1">
-				<div class="tx-home">
-					<div class="t1">
-						<h2>At Acossia, we believe that every business has a unique story waiting to be told.</h2>
-					</div>
-					<div class="t2">
-						<h1>Welcome to Acossia Acossia Acossia</h1>
-					</div>
-				</div>
-			</div>
-		</section>
-		<section id="About" class="aboutmain">
-			<div class="about-container">
-				<div class="h">
-					<strong>
-						<h1>About Us</h1>
-					</strong>
-				</div>
-				<div class="about-main">
-					<div class="about-con">
-						<div class="about-sub">
-							<div class="about-text">
-								<h1>Welcome to Acossia</h1>
-								<p>CRAFTING UNIQUE SUCCESS STORIES</p>
-								<p>At Acossia, we believe that every business has a unique story waiting to be told. We
-									specialize in transforming ecommerce ambitions into compelling success narratives
-									that resonate with audiences worldwide. Our dedication to crafting bespoke solutions
-									ensures that your journey with us is as remarkable as your business itself.</p>
-								<p><b>Discover how we make your story stand out:</b></p>
-								<p>● Tailored Strategies: Personalized approaches that align with your brand’s vision
-									and goals. ● Innovative Solutions: Creative techniques to differentiate your
-									ecommerce presence in a competitive landscape. ● Client-Centric Focus: Collaborative
-									partnerships that prioritize your success and growth. ● Measurable Impact: Achieving
-									tangible results that elevate your brand’s narrative and market position.</p>
-							</div>
-							<div class="about-img">
-								<img src="asset/img/taj2.jpg">
-							</div>
-						</div>
-						<div class="about-sub">
-							<div class="about-img-1">
-								<div class="img">
-									<img src="asset/img/taj1.jpg" height="400px" width="250px">
-								</div>
-								<div class="img">
-									<img src="C:\Monu\asset\IMG\taj6.jpg" height="400px" width="250px">
-								</div>
-							</div>
-							<div class="about-text">
-								<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Nemo iusto quidem laborum
-									atque, sapiente ipsa excepturi fuga cum sed in assumenda eos quasi harum culpa
-									laboriosam nulla, incidunt quae. Voluptatum.</p>
-								<p><b>Aliquid fuga sunt velit, temporibus molestias ab. Ipsa nesciunt totam, aliquid
-										dignissimos.</b></p>
-								<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Nesciunt ut a dolorem,
-									consectetur, eos suscipit consequatur magnam est dolore obcaecati adipisci expedita,
-									vero, iste ducimus qui numquam animi facilis officia?</p>
-							</div>
-						</div>
-					</div>
-				</div>
-			</div>
-		</section>
-		<section id="service" class="servicemain">
-			<div class="service-container">
-				<div class="main-text">
-					<p>
-					<h1>Our Service</h1><br>Voluptates architecto provident deserunt.</p>
-				</div>
-				<div class="service-cont">
-					<div class="sub-con">
-						01<br>
-						<h3>ACCOUNT MANAGEMENT</h3>
-						● Setup & Optimization<br>
-						● Listing Management<br>
-						● Inventory Monitoring<br>
-						● Performance Monitoring<br>
-						● Order Management<br>
-						● Feedback & Review Management<br>
-						● Account Health Checkups
-					</div>
-					<div class="sub-con">02<br>
-						<h3>IMAGING</h3>
-						● Product Photography<br>
-						● 360-Degree Product Photography<br>
-						● Lifestyle Photography<br>
-						● Image Editing and Enhancement<br>
-						● Infographics and Product Diagrams<br>
-						● Amazon Enhanced Brand Content (EBC)<br>
-						● Video Production<br>
-						● Image Consulting<br>
-						● Image Hosting and Management<br>
-					</div>
-					<div class="sub-con">03<br>
-						<h3>CATALOGING</h3><br>
-						● Product Listing Creation<br>
-						● Product Data Enhancement<br>
-						● Attribute Standardization<br>
-						● Category Management<br>
-						● Catalog Updates<br>
-						● Cross-Selling and Up-Selling<br>
-						● Competitor Analysis<br>
-						● Content Localization<br>
-						● Quality Assurance<br>
-						● Catalog Optimization<br>
-						● Bulk Uploads and Management<br>
-					</div>
-					<div class="sub-con">04<br>
-						<h3>ACCOUNT MANAGEMENT</h3>
-						● Setup & Optimization<br>
-						● Listing Management<br>
-						● Inventory Monitoring<br>
-						● Performance Monitoring<br>
-						● Order Management<br>
-						● Feedback & Review Management<br>
-						● Account Health Checkups
-					</div>
-					<div class="sub-con">05<br>
-						<h3>ADVERTISING OPTIMIZATION</h3>
-						● Campaign Strategy and Planning<br>
-						● Keyword Research and Optimization<br>
-						● Ad Creative Development<br>
-						● Campaign Setup and Structure<br>
-						● Bid Management<br>
-						● Negative Keyword Management<br>
-						● Campaign Monitoring and Optimization<br>
-						● A/B Testing<br>
-						● Promotional Campaigns<br>
-						● Reporting and Analysis<br>
-						● Competitor Analysis<br>
-						● Consulting and Training<br>
-					</div>
-					<div class="sub-con">06<br>
-						<h3>TRAINING</h3><br>
-						● Amazon Seller Central Training<br>
-						● Product Listing Optimization<br>
-						● Amazon Advertising Training<br>
-						● Inventory Management Training<br>
-						● Amazon SEO Training<br>
-						● Performance Metrics and Analytics<br>
-						● Policy and Compliance<br>
-						● Customer Service Excellence<br>
-						● Brand Registry and Protection<br>
-						● International Expansion<br>
-						● Advanced Strategies<br>
-						● Customized Workshops and Webinars<br>
-					</div>
-					<div class="sub-con">07<br>
-						<h3>FBA PREPARATION</h3><br>
-						● Product Inspection<br>
-						● Labeling and Barcoding<br>
-						● Packaging and Repackaging<br>
-						● Product Bundling<br>
-						● Inventory Management<br>
-						● Shipment Preparation<br>
-						● Compliance and Documentation<br>
-						● Storage and Warehousing<br>
-						● Returns Processing<br>
-						● Consulting and Training<br>
-						● Quality Control<br>
-						● Customized Services<br>
-					</div>
-				</div>
-			</div>
-		</section>
-		<section id="article" class="articlemain">
-			<div class="article-container">
-				<div class="article-head">
-					<h2><strong>Latest Articles</strong></h2>Architecto provident deserunt eveniet libero
-				</div>
-				<div class="article-main">
-					<div class="article-sub">
-						<div class="article">
-							<div class="article-img"><img src="asset\img\pic21.jpg" height="400px" width="300px"></div>
-							<div class="article-text">
-								<p>Notification 1</p>
-								<p>Fuga quae ratione inventore Preferendis porro.</p>
-								<a href="#">Go To The Articles</a>
-							</div>
-						</div>
-						<div class="article">
-							<div class="article-img"><img src="asset\img\pic31.jpg" height="400px" width="300px"></div>
-							<div class="article-text">
-								<p>Notification 2</p>
-								<p>Fuga quae ratione inventore Preferendis porro.</p>
-								<a href="#">Go To The Articles</a>
-							</div>
-						</div>
-						<div class="article">
-							<div class="article-img"><img src="asset\img\pic41.jpg" height="400px" width="300px"></div>
-							<div class="article-text">
-								<p>Notification 3</p>
-								<p>Fuga quae ratione inventore Preferendis porro.</p>
-								<a href="#">Go To The Articles</a>
-							</div>
-						</div>
-					</div>
-				</div>
-			</div>
-		</section>
-		<section id="contact" class="contactmain">
-			<div class="contact-bro">
-				<div class="contact-main">
-					<spam class="quary-text">
-						<h2>Quary Related</h2>
-					</spam>
-					<div class="contact-container">
-						<div class="logo">
-							<h2>Social Media Us</h2>
-							<div class="material-block">
-								<div class="socials-facebook"><i class="fab fa-facebook"></i></div>
-								<div class="socials-facebook"><i class="fab fa-twitter"></i></div>
-								<div class="socials-instagram"><i class="fab fa-instagram"></i></div>
-								<div class="socials-linkedin"><i class="fab fa-linkedin"></i></div>
-								<div class="socials-youtube"><i class="fab fa-youtube"></i></div><br>
-							</div>
-						</div>
-						<div class="connect">
-							<h2>Contact Us</h2>
-							<div class="Phone"><strong>Phone:</strong><br><a href="#">+91 999*******</a></div>
-							<div class="Phone"><strong>Address:</strong><br><a href="#">Deeksha KCR Town, Rohta,
-									Agra</a></div>
-							<div class="Phone"><strong>Email:</strong><br><a href="#">info@acossia.com</a></div>
-							<div class="whatsapp">
-								<div class="what-img"><a href="#"><img src="asset/img/what.png" height="35px"
-											width="35px"></a></div>
-								<div class="what-text"><a href="#">Chat on Whatsapp</a></div>
-							</div>
-						</div>
-						<div class="form">
-							<h2>Drop A Contact</h2>
-							<div class="form1">
-								<input type="text" placeholder="Name" required>
-								<input type="text" placeholder="Phone no" required>
-							</div>
-							<div class="form1">
-								<input type="text" placeholder="Email" required>
-								<input type="text" placeholder="Subject" required>
-							</div>
-							<textarea placeholder="Enter your query" required rows="3"></textarea><br>
-							<div class="btn">
-								<button type="submit">Send</button>
-							</div>
-						</div>
-					</div>
-				</div>
-			</div>
-		</section>
-	</main>
-</body>
-
-</html>
+</body></html>
